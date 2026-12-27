@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURA — پلتفرم کشف برندهای لوکس زیبایی و فروشگاه‌های معتبر</title>
+    <meta
+      name="description"
+      content="AURA؛ راهنمای مدرن و ادیتوریال برای کشف برندهای بین‌المللی زیبایی، شناخت محصولات نمادین و پیدا کردن فروشگاه‌ها و بوتیک‌های معتبر."
+    />
+    <meta name="theme-color" content="#09090b" />
+
+    <!-- Google Fonts: Vazirmatn (Persian RTL), Cormorant Garamond (Luxury Serif), Plus Jakarta Sans (Micro UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&family=Vazirmatn:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/components.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#brands">رفتن به بخش برندها</a>
+
+    <!-- ==================== Sticky Glass Navbar ==================== -->
+    <header class="site-header" id="siteHeader">
+      <div class="container nav-inner">
+        <a href="#top" class="brand-logo" aria-label="AURA Home">
+          <span class="brand-logo-mark">AURA</span>
+          <span class="brand-logo-dot" aria-hidden="true"></span>
+        </a>
+
+        <nav aria-label="منوی اصلی">
+          <ul class="nav-links">
+            <li><a href="#brands">کشف برندها</a></li>
+            <li><a href="#stores">از کجا بخرید؟</a></li>
+            <li><a href="#finder">یافتن امضای من</a></li>
+            <li><a href="#guide">راهنمای اصالت</a></li>
+            <li><a href="#suggest">پیشنهاد فروشگاه</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            id="openSearchBtn"
+            aria-label="جستجوی برند یا فروشگاه"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.6-3.6" stroke-linecap="round" />
+            </svg>
+            <span class="btn-label">جستجو</span>
+            <span class="kbd-hint">⌘K</span>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn"
+            id="openWishlistBtn"
+            aria-label="کمد زیبایی من"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path
+                d="M12 20.5s-7.5-4.7-9.2-9.2C1.6 8 3.6 4.8 7 4.8c2 0 3.4 1 5 2.8 1.6-1.8 3-2.8 5-2.8 3.4 0 5.4 3.2 4.2 6.5-1.7 4.5-9.2 9.2-9.2 9.2z"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span class="btn-label">کمد من</span>
+            <span class="wishlist-count is-empty" id="wishlistBadge">0</span>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn menu-toggle"
+            id="openMenuBtn"
+            aria-label="باز کردن منو"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M4 7h16M4 12h16M4 17h10" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ==================== Hero Section ==================== -->
+      <section class="hero">
+        <div class="hero-aura-orb hero-aura-orb--pink" aria-hidden="true"></div>
+        <div class="hero-aura-orb hero-aura-orb--champagne" aria-hidden="true"></div>
+
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="hero-badge-dot" aria-hidden="true"></span>
+              <span>راهنمای لوکس کشف زیبایی</span>
+              <span class="micro-en">VOL. 01</span>
+            </div>
+
+            <h1 class="hero-title">
+              برندهای ماندگار را بشناس؛<br />
+              با <span class="accent-serif">اطمینان</span> پیدا کن.
+            </h1>
+
+            <p class="hero-subtitle">
+              <strong>AURA</strong> یک مجله‌ی تعاملی و دایرکتوری مدرن برای کشف برندهای معتبر آرایشی،
+              مراقبت پوست و عطر است. اینجا برای هر برند، فروشگاه‌ها و بوتیک‌های تاییدشده‌ی داخلی و
+              بین‌المللی را یکجا می‌بینید.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#brands" class="btn btn-primary">
+                <span>شروع کشف برندها</span>
+                <span aria-hidden="true">←</span>
+              </a>
+              <a href="#finder" class="btn btn-ghost">
+                <span>تست کشف امضای زیبایی</span>
+              </a>
+            </div>
+
+            <div class="hero-metrics">
+              <div>
+                <span class="metric-val" id="metricBrands">06</span>
+                <span class="metric-label">برند بین‌المللی منتخب</span>
+              </div>
+              <div>
+                <span class="metric-val" id="metricStores">08</span>
+                <span class="metric-label">مقصد خرید و جایگاه شریک</span>
+              </div>
+              <div>
+                <span class="metric-val">100%</span>
+                <span class="metric-label">اسکلت آماده گیت‌هاب</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-frame">
+              <img
+                src="assets/images/hero-vessels.jpg"
+                alt="مجموعه بطری‌های شیشه‌ای لوکس در نورپردازی صورتی و مشکی AURA"
+              />
+              <div class="hero-frame-caption">
+                <div>
+                  <span class="micro-en">CURATED EDIT · 2026</span>
+                  <div class="hero-frame-title">The Beauty Archive</div>
+                </div>
+                <span class="micro-en" style="color: var(--champagne)">9:16 → WEB</span>
+              </div>
+            </div>
+
+            <div class="hero-float-card">
+              <div class="float-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M9 12.5l2 2 4.5-5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M12 3l7.5 3.3v5.4c0 4.6-3.2 8.8-7.5 9.8-4.3-1-7.5-5.2-7.5-9.8V6.3L12 3z" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <div class="float-card-title">کشف + مسیر خرید مطمئن</div>
+                <div class="float-card-sub">روی هر برند بزنید تا فروشگاه‌ها باز شوند</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Luxury Marquee Strip ==================== -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span class="marquee-item">Dior Beauty</span>
+            <span class="marquee-item">La Mer</span>
+            <span class="marquee-item">Charlotte Tilbury</span>
+            <span class="marquee-item">Byredo</span>
+            <span class="marquee-item">Kérastase</span>
+            <span class="marquee-item">Aesop</span>
+            <span class="marquee-item">Verified Stockists</span>
+          </div>
+          <div class="marquee-group">
+            <span class="marquee-item">Dior Beauty</span>
+            <span class="marquee-item">La Mer</span>
+            <span class="marquee-item">Charlotte Tilbury</span>
+            <span class="marquee-item">Byredo</span>
+            <span class="marquee-item">Kérastase</span>
+            <span class="marquee-item">Aesop</span>
+            <span class="marquee-item">Verified Stockists</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== Brand Discovery Grid ==================== -->
+      <section class="section-block" id="brands">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <div class="section-eyebrow">
+                <span class="micro-en">CURATED HOUSES</span>
+              </div>
+              <h2 class="section-title">برندهای منتخب AURA</h2>
+              <p class="section-desc">
+                ماوس را روی هر کارت ببرید تا بافت ماکرو محصول نمایش داده شود. با کلیک روی هر برند،
+                داستان کوتاه، محصول نمادین و لیست فروشگاه‌های ارائه‌دهنده باز می‌شود.
+              </p>
+            </div>
+            <span class="results-meta" id="brandCountLabel">در حال نمایش ۶ برند</span>
+          </div>
+
+          <div class="filter-toolbar reveal">
+            <div class="filter-pills" id="brandCategoryFilters" role="tablist" aria-label="فیلتر دسته‌بندی برندها">
+              <button type="button" class="pill-btn is-active" data-cat="all">همه دسته‌ها</button>
+              <button type="button" class="pill-btn" data-cat="makeup">آرایش لوکس</button>
+              <button type="button" class="pill-btn" data-cat="skincare">مراقبت پوست</button>
+              <button type="button" class="pill-btn" data-cat="fragrance">عطر نیش</button>
+              <button type="button" class="pill-btn" data-cat="haircare">مراقبت مو</button>
+            </div>
+            <button type="button" class="btn btn-ghost btn-sm" id="tierToggleBtn" data-tier="all">
+              سطح قیمت: همه
+            </button>
+          </div>
+
+          <div class="brands-grid" id="brandsGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <div class="container"><div class="section-divider"></div></div>
+
+      <!-- ==================== Verified Stockists Directory ==================== -->
+      <section class="section-block" id="stores">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <div class="section-eyebrow">
+                <span class="micro-en">WHERE TO BUY</span>
+              </div>
+              <h2 class="section-title">دایرکتوری فروشگاه‌ها و بوتیک‌ها</h2>
+              <p class="section-desc">
+                ترکیبی از مراجع رسمی بین‌المللی و جایگاه‌های نمونه‌ی قابل ویرایش برای معرفی
+                آنلاین‌شاپ‌ها و بوتیک‌های تاییدشده‌ی داخلی توسط شما.
+              </p>
+            </div>
+            <div class="filter-pills" id="storeTypeFilters" role="tablist" aria-label="فیلتر نوع فروشگاه">
+              <button type="button" class="pill-btn is-active" data-type="all">همه</button>
+              <button type="button" class="pill-btn" data-type="global">بین‌المللی</button>
+              <button type="button" class="pill-btn" data-type="online">آنلاین</button>
+              <button type="button" class="pill-btn" data-type="boutique">حضوری</button>
+            </div>
+          </div>
+
+          <div class="stores-grid" id="storesGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <div class="container"><div class="section-divider"></div></div>
+
+      <!-- ==================== Interactive Signature Finder Quiz ==================== -->
+      <section class="section-block" id="finder">
+        <div class="container">
+          <div class="quiz-shell reveal" id="quizShell">
+            <div class="quiz-header">
+              <div>
+                <div class="section-eyebrow">
+                  <span class="micro-en">INTERACTIVE EXPERIENCE</span>
+                </div>
+                <h2 class="section-title">یافتن امضای زیبایی من</h2>
+                <p class="section-desc">
+                  با ۳ انتخاب کوتاه، ببینید کدام سبک زیبایی و کدام برندها بیشتر به شخصیت و سلیقه‌ی شما نزدیک‌اند.
+                </p>
+              </div>
+              <div class="quiz-progress-wrap" id="quizProgressWrap">
+                <div class="quiz-step-label">
+                  <span id="quizStepText">مرحله ۱ از ۳</span>
+                  <span id="quizPercent">33%</span>
+                </div>
+                <div class="quiz-progress-bar">
+                  <div class="quiz-progress-fill" id="quizProgressFill"></div>
+                </div>
+              </div>
+            </div>
+
+            <div id="quizBody"></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="container"><div class="section-divider"></div></div>
+
+      <!-- ==================== Authenticity & Smart Buying Guide ==================== -->
+      <section class="section-block" id="guide">
+        <div class="container guide-layout">
+          <div class="reveal">
+            <div class="section-eyebrow">
+              <span class="micro-en">TRUST &amp; AUTHENTICITY</span>
+            </div>
+            <h2 class="section-title">راهنمای خرید هوشمند و تشخیص اصالت</h2>
+            <p class="section-desc">
+              چون هدف AURA فقط معرفی ظاهری نیست، این بخش به مخاطب کمک می‌کند با خیال راحت خرید کند و
+              اعتماد بلندمدت به برند شما شکل بگیرد.
+            </p>
+
+            <div class="guide-note-card">
+              <div class="guide-note-title">ایده‌ی توسعه برای نسخه‌های بعدی</div>
+              <p class="guide-note-text">
+                در فازهای بعدی می‌توانیم به این بخش «چک‌لیست تعاملی قبل از خرید»، «مقایسه‌ی قیمت بین
+                فروشگاه‌ها» و «صفحه‌ی اختصاصی امتیاز و تجربه‌ی کاربران» را هم اضافه کنیم.
+              </p>
+            </div>
+          </div>
+
+          <div class="accordion-list reveal" id="guideAccordion"></div>
+        </div>
+      </section>
+
+      <div class="container"><div class="section-divider"></div></div>
+
+      <!-- ==================== Suggest a Store / Brand ==================== -->
+      <section class="section-block" id="suggest">
+        <div class="container">
+          <div class="suggest-box reveal">
+            <div>
+              <div class="section-eyebrow">
+                <span class="micro-en">COMMUNITY CURATION</span>
+              </div>
+              <h2 class="section-title">فروشگاه یا برندی می‌شناسید؟</h2>
+              <p class="section-desc">
+                مخاطبان می‌توانند فروشگاه‌های مطمئن یا برندهایی که دوست دارند بررسی شوند را پیشنهاد بدهند.
+                این فرم فعلاً در حالت اسکلت (نمایشی) است و بعداً می‌توانیم آن را به ایمیل، گوگل‌شیت یا
+                دیتابیس واقعی متصل کنیم.
+              </p>
+            </div>
+
+            <form class="suggest-form" id="suggestForm" novalidate>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="sgName">نام فروشگاه یا برند *</label>
+                  <input id="sgName" name="name" type="text" placeholder="مثلاً: بوتیک رز" required />
+                </div>
+                <div class="field">
+                  <label for="sgType">نوع پیشنهاد</label>
+                  <select id="sgType" name="type">
+                    <option value="online">فروشگاه آنلاین</option>
+                    <option value="boutique">بوتیک حضوری</option>
+                    <option value="brand">معرفی برند جدید</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="sgLink">آیدی اینستاگرام یا آدرس وب‌سایت *</label>
+                <input id="sgLink" name="link" type="text" dir="ltr" placeholder="@instagram_handle or https://..." required />
+              </div>
+
+              <div class="field">
+                <label for="sgNote">کدام برندها را دارد یا تجربه‌ی شما چطور بود؟</label>
+                <textarea id="sgNote" name="note" placeholder="مثلاً: دیور و شارلوت تیلبری دارد، بسته‌بندی و پشتیبانی بسیار خوب بود..."></textarea>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; margin-top:0.25rem;">
+                <span class="form-hint">نسخه‌ی دمو: ارسال‌ها فعلاً محلی نمایش داده می‌شوند.</span>
+                <button type="submit" class="btn btn-primary">ارسال پیشنهاد</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== Footer ==================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <span class="footer-wordmark">AURA</span>
+            <p class="footer-tagline">
+              مقصد مدرن برای کشف برندهای معتبر زیبایی، شناخت دقیق‌تر محصولات و پیدا کردن امن‌ترین
+              فروشگاه‌ها. ساخته شده با عشق برای نخستین قدم شما در دنیای وب.
+            </p>
+          </div>
+
+          <div>
+            <div class="footer-col-title">دسترسی سریع</div>
+            <ul class="footer-links">
+              <li><a href="#brands">کشف برندهای منتخب</a></li>
+              <li><a href="#stores">دایرکتوری فروشگاه‌ها</a></li>
+              <li><a href="#finder">یافتن امضای زیبایی</a></li>
+              <li><a href="#guide">راهنمای اصالت</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="footer-col-title">ویرایش محتوا و توسعه</div>
+            <ul class="footer-links">
+              <li><a href="#suggest">پیشنهاد فروشگاه جدید</a></li>
+              <li><span style="color: var(--text-subtle);">برندها: </span><code class="ltr-en" style="font-family:monospace;font-size:0.8rem;color:var(--champagne);">data/brands.js</code></li>
+              <li><span style="color: var(--text-subtle);">فروشگاه‌ها: </span><code class="ltr-en" style="font-family:monospace;font-size:0.8rem;color:var(--champagne);">data/stores.js</code></li>
+              <li><span style="color: var(--text-subtle);">آماده انتشار روی </span><strong style="color:var(--blush);font-weight:500;">GitHub Pages</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 AURA Beauty Discovery — اسکلت تعاملی نسخه ۱.۰</span>
+          <span class="micro-en">DISCOVER YOUR WORLD.</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==================== Shared Backdrop ==================== -->
+    <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+    <!-- ==================== Brand Detail & Stockists Drawer ==================== -->
+    <aside
+      class="drawer"
+      id="brandDrawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="brandDrawerTitle"
+      aria-hidden="true"
+    >
+      <div class="drawer-head">
+        <span class="drawer-title" id="brandDrawerTitle">معرفی برند و فروشگاه‌ها</span>
+        <button type="button" class="close-btn" data-close-overlays aria-label="بستن">×</button>
+      </div>
+      <div class="drawer-body" id="brandDrawerBody"></div>
+      <div class="drawer-footer" id="brandDrawerFooter"></div>
+    </aside>
+
+    <!-- ==================== Wishlist ("My Beauty Edit") Drawer ==================== -->
+    <aside
+      class="drawer"
+      id="wishlistDrawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="wishlistDrawerTitle"
+      aria-hidden="true"
+    >
+      <div class="drawer-head">
+        <span class="drawer-title" id="wishlistDrawerTitle">کمد زیبایی من</span>
+        <button type="button" class="close-btn" data-close-overlays aria-label="بستن">×</button>
+      </div>
+      <div class="drawer-body" id="wishlistDrawerBody"></div>
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-primary" id="copyWishlistBtn">کپی لیست برای خرید</button>
+        <button type="button" class="btn btn-ghost" id="clearWishlistBtn">پاک کردن</button>
+      </div>
+    </aside>
+
+    <!-- ==================== Mobile Navigation Drawer ==================== -->
+    <aside
+      class="drawer mobile-nav-drawer"
+      id="mobileNavDrawer"
+      role="dialog"
+      aria-modal="true"
+      aria-label="منوی موبایل"
+      aria-hidden="true"
+    >
+      <div class="drawer-head">
+        <span class="brand-logo-mark" style="font-size:1.45rem;">AURA</span>
+        <button type="button" class="close-btn" data-close-overlays aria-label="بستن">×</button>
+      </div>
+      <div class="drawer-body">
+        <ul class="mobile-nav-links" id="mobileNavLinks">
+          <li><a href="#brands">کشف برندها</a></li>
+          <li><a href="#stores">از کجا بخرید؟</a></li>
+          <li><a href="#finder">یافتن امضای من</a></li>
+          <li><a href="#guide">راهنمای اصالت</a></li>
+          <li><a href="#suggest">پیشنهاد فروشگاه</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- ==================== Fullscreen Live Search Modal ==================== -->
+    <div
+      class="search-modal"
+      id="searchModal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="جستجو در AURA"
+      aria-hidden="true"
+    >
+      <div class="search-panel">
+        <div class="search-input-bar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M20 20l-3.6-3.6" stroke-linecap="round" />
+          </svg>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="نام برند (Dior, لا مر)، محصول، دسته‌بندی یا فروشگاه..."
+            autocomplete="off"
+          />
+          <button type="button" class="close-btn" data-close-overlays aria-label="بستن جستجو">×</button>
+        </div>
+        <div class="search-results" id="searchResults"></div>
+      </div>
+    </div>
+
+    <!-- ==================== Toast Notification ==================== -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <!-- Data & App Scripts (classic scripts for zero-CORS local & GitHub Pages compatibility) -->
+    <script src="data/brands.js"></script>
+    <script src="data/stores.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
